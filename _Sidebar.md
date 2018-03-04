@@ -1,4 +1,4 @@
-* Quick Start guide
+* [Quick start guide](https://github.com/ibroadlink/opensmarthome/wiki/Quick-Start-guide)
 * How to's
   * How to get your licenses
   * How to get your product samples
